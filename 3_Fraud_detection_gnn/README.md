@@ -59,7 +59,7 @@ Transaction nodes carry ten numerical features:
 
 Amount and time components are standardised using training-period statistics. Card and merchant nodes currently receive constant placeholder features. Identifiers and fraud labels are excluded from node features.
 
-These features expose time, amount, and category information for neighbourhood aggregation. They relate conceptually to the transaction behaviour captured by the time-window RFM features in the [section 2 classification work](../2_Fradulent_transaction_classification_decision_framework/), but do not explicitly calculate recency, frequency, or monetary aggregates over windows.
+These features expose time, amount, and category information for neighbourhood aggregation. They relate conceptually to the transaction behaviour captured by the time-window RFM features in the [section 2 classification work](../2_Fraud_classification_decision_framework/), but do not explicitly calculate recency, frequency, or monetary aggregates over windows.
 
 The current retained configuration combines the paper's neighbour-sampling and layer-size settings with the following hyperparameters:
 
