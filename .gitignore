@@ -221,3 +221,6 @@ __marimo__/
 
 # Exported 3a-3e GNN models and preprocessing bundles
 /3[a-e]_gnn_models/
+/failed_experiment
+*/graphsage_runs/
+/3_Fraud_classification_w_shallow_embedd/

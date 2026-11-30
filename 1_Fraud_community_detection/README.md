@@ -12,8 +12,8 @@ Community size means the number of nodes (cards plus merchants). Fraud percentag
 
 ## Purpose
 
-- **Locate concentrations of fraud.** Identify groups of cards and merchants whose internal connections have a high proportion of fraud label.
-- **Investigate cards sharing the same patterns.** Merchants targeted by the same group of card holders can indicate **compromised cards used by a single fraudster** following the same Fraud strategy. Shared shopping behaviour is an alternative explanation to investigate.
+This analysis identifies closely related groups of cards and merchants whose internal connections have a high proportion of fraud label.
+- **Investigate cards sharing the same transaction patterns.** Merchants targeted by the same group of card holders can indicate **compromised cards used by the same fraudster** following the same Fraud strategy. Shared shopping behaviour is an alternative explanation to investigate.
 - **Detect potentially undiscovered fraud.** Transactions currently labelled non-fraudulent within communities with frequent fraud may warrant review to determine missed detection
 - **Investigate possible collusion.** Card holders within communities with high levels of fraud warrant investigation for possible involvement in **collusive fraud**, while distinguishing willing participation from victims of card compromise.
 

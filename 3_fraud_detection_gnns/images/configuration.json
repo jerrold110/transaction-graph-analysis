@@ -1,0 +1,18 @@
+{
+  "learning_rate": 0.0005,
+  "dropout": 0.1,
+  "fraud_weight": 5,
+  "num_samples": [
+    2,
+    32
+  ],
+  "layer_sizes": [
+    64,
+    64
+  ],
+  "batch_size": 128,
+  "epochs": 80,
+  "patience": 8,
+  "seed": 42,
+  "threshold": 0.5
+}
